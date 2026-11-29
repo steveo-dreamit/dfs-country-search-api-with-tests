@@ -1,0 +1,60 @@
+{
+  "consumer": {
+    "name": "Country Search Consumer"
+  },
+  "provider": {
+    "name": "dfs-country-search"
+  },
+  "interactions": [
+    {
+      "description": "searches for Canada by term",
+      "request": {
+        "method": "GET",
+        "path": "/api/countries/search",
+        "query": {
+          "term": "Canada"
+        },
+        "headers": {
+          "Accept": "application/json"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "body": [
+          {
+            "name": "Canada",
+            "code": "CA"
+          }
+        ]
+      }
+    },
+    {
+      "description": "returns an empty list when the term is empty",
+      "request": {
+        "method": "GET",
+        "path": "/api/countries/search",
+        "query": {
+          "term": ""
+        },
+        "headers": {
+          "Accept": "application/json"
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "body": []
+      }
+    }
+  ],
+  "metadata": {
+    "pactSpecification": {
+      "version": "3.0.0"
+    }
+  }
+}
