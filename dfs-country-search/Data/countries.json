@@ -1,0 +1,596 @@
+﻿[
+  {
+    "id": 1,
+    "name": "France",
+    "officialName": "French Republic",
+    "capital": "Paris",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "French"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Eiffel Tower",
+      "Mont Blanc"
+    ],
+    "description": "Known for its wine, cheese and art galleries. Paris sits on the River Seine."
+  },
+  {
+    "id": 2,
+    "name": "Germany",
+    "officialName": "Federal Republic of Germany",
+    "capital": "Berlin",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Brandenburg Gate",
+      "Black Forest"
+    ],
+    "description": "Known for its engineering, castles and the River Rhine."
+  },
+  {
+    "id": 3,
+    "name": "Spain",
+    "officialName": "Kingdom of Spain",
+    "capital": "Madrid",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Sagrada Familia",
+      "Alhambra"
+    ],
+    "description": "Known for its beaches, flamenco and Mediterranean coastline."
+  },
+  {
+    "id": 4,
+    "name": "Italy",
+    "officialName": "Italian Republic",
+    "capital": "Rome",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Italian"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Colosseum",
+      "Leaning Tower of Pisa"
+    ],
+    "description": "Known for its pasta, Renaissance art and Mediterranean coastline. Home to an active volcano, Mount Etna."
+  },
+  {
+    "id": 5,
+    "name": "Portugal",
+    "officialName": "Portuguese Republic",
+    "capital": "Lisbon",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Belem Tower"
+    ],
+    "description": "Known for its Atlantic coastline, port wine and ceramic tiles."
+  },
+  {
+    "id": 6,
+    "name": "Ireland",
+    "officialName": "Ireland",
+    "capital": "Dublin",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Irish",
+      "English"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Cliffs of Moher"
+    ],
+    "description": "Known for its green countryside, folk music and the River Liffey in Dublin."
+  },
+  {
+    "id": 7,
+    "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "capital": "London",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "English"
+    ],
+    "currency": {
+      "name": "Pound Sterling",
+      "code": "GBP"
+    },
+    "landmarks": [
+      "Big Ben",
+      "Stonehenge"
+    ],
+    "description": "An island nation known for its royal palaces, tea and the River Thames."
+  },
+  {
+    "id": 8,
+    "name": "Iceland",
+    "officialName": "Iceland",
+    "capital": "Reykjavik",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Icelandic"
+    ],
+    "currency": {
+      "name": "Icelandic Krona",
+      "code": "ISK"
+    },
+    "landmarks": [
+      "Blue Lagoon"
+    ],
+    "description": "An island nation known for its glaciers, geysers and active volcano landscapes."
+  },
+  {
+    "id": 9,
+    "name": "Norway",
+    "officialName": "Kingdom of Norway",
+    "capital": "Oslo",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "languages": [
+      "Norwegian"
+    ],
+    "currency": {
+      "name": "Norwegian Krone",
+      "code": "NOK"
+    },
+    "landmarks": [
+      "Geirangerfjord"
+    ],
+    "description": "Known for its fjords, mountains and the northern lights."
+  },
+  {
+    "id": 10,
+    "name": "Switzerland",
+    "officialName": "Swiss Confederation",
+    "capital": "Bern",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German",
+      "French",
+      "Italian",
+      "Romansh"
+    ],
+    "currency": {
+      "name": "Swiss Franc",
+      "code": "CHF"
+    },
+    "landmarks": [
+      "Matterhorn"
+    ],
+    "description": "A landlocked country known for its Alps, chocolate and watches."
+  },
+  {
+    "id": 11,
+    "name": "Austria",
+    "officialName": "Republic of Austria",
+    "capital": "Vienna",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": [
+      "German"
+    ],
+    "currency": {
+      "name": "Euro",
+      "code": "EUR"
+    },
+    "landmarks": [
+      "Schonbrunn Palace"
+    ],
+    "description": "A landlocked country known for classical music, the Alps and the River Danube."
+  },
+  {
+    "id": 12,
+    "name": "Canada",
+    "officialName": "Canada",
+    "capital": "Ottawa",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currency": {
+      "name": "Canadian Dollar",
+      "code": "CAD"
+    },
+    "landmarks": [
+      "Niagara Falls",
+      "Banff National Park"
+    ],
+    "description": "Known for its lakes, forests, maple syrup and cold winters."
+  },
+  {
+    "id": 13,
+    "name": "United States",
+    "officialName": "United States of America",
+    "capital": "Washington, D.C.",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "English"
+    ],
+    "currency": {
+      "name": "United States Dollar",
+      "code": "USD"
+    },
+    "landmarks": [
+      "Grand Canyon",
+      "Statue of Liberty"
+    ],
+    "description": "Known for its national parks, varied landscapes and the Mississippi River."
+  },
+  {
+    "id": 14,
+    "name": "Mexico",
+    "officialName": "United Mexican States",
+    "capital": "Mexico City",
+    "region": "Americas",
+    "subregion": "North America",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": {
+      "name": "Mexican Peso",
+      "code": "MXN"
+    },
+    "landmarks": [
+      "Chichen Itza"
+    ],
+    "description": "Known for its ancient pyramids, beaches and spicy cuisine."
+  },
+  {
+    "id": 15,
+    "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
+    "capital": "Brasilia",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": {
+      "name": "Brazilian Real",
+      "code": "BRL"
+    },
+    "landmarks": [
+      "Christ the Redeemer",
+      "Iguazu Falls"
+    ],
+    "description": "Known for its rainforest, carnival and the Amazon River."
+  },
+  {
+    "id": 16,
+    "name": "Argentina",
+    "officialName": "Argentine Republic",
+    "capital": "Buenos Aires",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": {
+      "name": "Argentine Peso",
+      "code": "ARS"
+    },
+    "landmarks": [
+      "Iguazu Falls",
+      "Perito Moreno Glacier"
+    ],
+    "description": "Known for its tango, grasslands and glaciers in Patagonia."
+  },
+  {
+    "id": 17,
+    "name": "Peru",
+    "officialName": "Republic of Peru",
+    "capital": "Lima",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish",
+      "Quechua"
+    ],
+    "currency": {
+      "name": "Sol",
+      "code": "PEN"
+    },
+    "landmarks": [
+      "Machu Picchu"
+    ],
+    "description": "Known for its ancient Inca ruins, Andes mountains and part of the Amazon rainforest."
+  },
+  {
+    "id": 18,
+    "name": "Chile",
+    "officialName": "Republic of Chile",
+    "capital": "Santiago",
+    "region": "Americas",
+    "subregion": "South America",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": {
+      "name": "Chilean Peso",
+      "code": "CLP"
+    },
+    "landmarks": [
+      "Easter Island"
+    ],
+    "description": "A long, narrow country known for its desert, glaciers and Pacific coastline."
+  },
+  {
+    "id": 19,
+    "name": "Japan",
+    "officialName": "Japan",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Japanese"
+    ],
+    "currency": {
+      "name": "Yen",
+      "code": "JPY"
+    },
+    "landmarks": [
+      "Mount Fuji"
+    ],
+    "description": "An island nation known for its temples, cherry blossoms and an active volcano, Mount Fuji."
+  },
+  {
+    "id": 20,
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "capital": "Beijing",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": [
+      "Mandarin"
+    ],
+    "currency": {
+      "name": "Renminbi",
+      "code": "CNY"
+    },
+    "landmarks": [
+      "Great Wall of China",
+      "Forbidden City"
+    ],
+    "description": "Known for its ancient history, tea and the Yangtze River."
+  },
+  {
+    "id": 21,
+    "name": "India",
+    "officialName": "Republic of India",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Hindi",
+      "English"
+    ],
+    "currency": {
+      "name": "Indian Rupee",
+      "code": "INR"
+    },
+    "landmarks": [
+      "Taj Mahal"
+    ],
+    "description": "Known for its spices, festivals and the River Ganges."
+  },
+  {
+    "id": 22,
+    "name": "Nepal",
+    "officialName": "Federal Democratic Republic of Nepal",
+    "capital": "Kathmandu",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "languages": [
+      "Nepali"
+    ],
+    "currency": {
+      "name": "Nepalese Rupee",
+      "code": "NPR"
+    },
+    "landmarks": [
+      "Mount Everest"
+    ],
+    "description": "A landlocked country in the Himalayas, home to Mount Everest."
+  },
+  {
+    "id": 23,
+    "name": "Thailand",
+    "officialName": "Kingdom of Thailand",
+    "capital": "Bangkok",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Thai"
+    ],
+    "currency": {
+      "name": "Baht",
+      "code": "THB"
+    },
+    "landmarks": [
+      "Grand Palace"
+    ],
+    "description": "Known for its temples, beaches and street food."
+  },
+  {
+    "id": 24,
+    "name": "Indonesia",
+    "officialName": "Republic of Indonesia",
+    "capital": "Jakarta",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "languages": [
+      "Indonesian"
+    ],
+    "currency": {
+      "name": "Indonesian Rupiah",
+      "code": "IDR"
+    },
+    "landmarks": [
+      "Borobudur"
+    ],
+    "description": "An island nation of thousands of islands, known for its rainforest and many an active volcano."
+  },
+  {
+    "id": 25,
+    "name": "Egypt",
+    "officialName": "Arab Republic of Egypt",
+    "capital": "Cairo",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": {
+      "name": "Egyptian Pound",
+      "code": "EGP"
+    },
+    "landmarks": [
+      "Pyramids of Giza"
+    ],
+    "description": "Known for its ancient pyramids, desert and the River Nile."
+  },
+  {
+    "id": 26,
+    "name": "Morocco",
+    "officialName": "Kingdom of Morocco",
+    "capital": "Rabat",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currency": {
+      "name": "Moroccan Dirham",
+      "code": "MAD"
+    },
+    "landmarks": [
+      "Hassan II Mosque"
+    ],
+    "description": "Known for its markets, desert and Atlas Mountains."
+  },
+  {
+    "id": 27,
+    "name": "Kenya",
+    "officialName": "Republic of Kenya",
+    "capital": "Nairobi",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "languages": [
+      "Swahili",
+      "English"
+    ],
+    "currency": {
+      "name": "Kenyan Shilling",
+      "code": "KES"
+    },
+    "landmarks": [
+      "Maasai Mara"
+    ],
+    "description": "Known for its savannah, wildlife safaris and long-distance runners."
+  },
+  {
+    "id": 28,
+    "name": "South Africa",
+    "officialName": "Republic of South Africa",
+    "capital": "Pretoria",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "languages": [
+      "Zulu",
+      "Xhosa",
+      "Afrikaans",
+      "English"
+    ],
+    "currency": {
+      "name": "Rand",
+      "code": "ZAR"
+    },
+    "landmarks": [
+      "Table Mountain"
+    ],
+    "description": "Known for its wildlife, vineyards and Table Mountain overlooking Cape Town."
+  },
+  {
+    "id": 29,
+    "name": "Australia",
+    "officialName": "Commonwealth of Australia",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "languages": [
+      "English"
+    ],
+    "currency": {
+      "name": "Australian Dollar",
+      "code": "AUD"
+    },
+    "landmarks": [
+      "Sydney Opera House",
+      "Great Barrier Reef"
+    ],
+    "description": "Known for its coral reef, desert outback and unique wildlife."
+  },
+  {
+    "id": 30,
+    "name": "New Zealand",
+    "officialName": "New Zealand",
+    "capital": "Wellington",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "languages": [
+      "English",
+      "Maori"
+    ],
+    "currency": {
+      "name": "New Zealand Dollar",
+      "code": "NZD"
+    },
+    "landmarks": [
+      "Milford Sound"
+    ],
+    "description": "An island nation known for its mountains, fjords and an active volcano or two."
+  }
+]
