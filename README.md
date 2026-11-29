@@ -1,6 +1,6 @@
 # dfs-country-search-api
 
-An ASP.NET Core Web API targeting .NET 8 that searches a list of countries and their metadata stored in `Data/countries.json`. 
+An ASP.NET Core Web API targeting .NET 10 that searches a list of countries and their metadata stored in `Data/countries.json`. 
 The API returns matching country records as JSON. Searches are case-insensitive, and can match values anywhere in the country record
 Multiple space-separated terms are supported; all terms must match the same record.
 
@@ -20,7 +20,7 @@ This approach satisfies the functional requirements while keeping the implementa
 
 ### Prerequisites
 
-- .NET 8 SDK
+- .NET 10 SDK
 
 ### Start the API
 
@@ -100,7 +100,63 @@ If `term` is empty or omitted, the endpoint returns an empty JSON array.
 - `Api/Controllers/CountrySearchController.cs` — HTTP API endpoints.
 - `Application/Managers` — search request processing.
 - `Application/Services` — country data loading and matching.
-- `Data/countries.json` — country metadata source.
+- `Data/countries.json` — source country data used to seed the database.
+- `app.db` — the local SQLite database created by the application.
+- `Model/AppDbContext.cs` — Entity Framework Core database mapping.
+
+## Embedded SQLite database
+
+The API uses SQLite through Entity Framework Core. The default connection in `appsettings.json` is `Data Source=app.db`, 
+so the database is an application-local file rather than a separate database server. 
+SQLite is therefore described as an embedded database in this project.
+
+At startup, the application:
+
+1. Opens or creates `app.db` using `EnsureCreatedAsync()`.
+2. Checks whether the country table is empty.
+3. Loads `Data/countries.json` only if the table needs initial data.
+4. Stores the deserialized country records in SQLite.
+
+Subsequent starts use the populated database instead of re-importing the JSON file. 
+The JSON file remains the initial seed source; the SQLite database becomes the runtime data store. Search results are not currently read directly from JSON by the running API.
+
+### Scaling and larger datasets
+
+SQLite is more suitable than a plain JSON file for structured storage, indexing, transactions, and persistent local data. 
+It can handle a considerably larger country dataset and avoids rereading and reparsing a JSON file on every application start.
+
+However, the current search service loads all country records from SQLite into memory and then applies regular-expression matching in C#. 
+Therefore, SQLite alone does not remove every scaling limitation. Its benefits will become more limited as the dataset grows or the API receives more concurrent traffic. 
+A future implementation may need to:
+
+- Define indexes and use server-side SQL filtering instead of loading every record.
+- Add pagination or a maximum page size.
+- Add caching for repeated searches.
+- Use full-text search or an external search service for large or complex text datasets.
+- Move to a server-based database or a horizontally scalable data tier when multiple application instances need shared, concurrent data writes.
+
+For a very large JSON file, the startup import may also require streaming or batched import instead of deserializing the complete file into a single list. 
+SQLite's embedded nature is generally a good fit for a single-instance, low-to-medium workload, but it is not a drop-in replacement for a distributed database.
+
+### Security considerations
+
+SQLite operations in this project use Entity Framework Core rather than concatenated SQL strings, reducing the risk of SQL injection. 
+The API should still validate and limit query input, especially if search is later implemented as raw SQL or full-text search. Because `app.db` contains application data, deployment should restrict filesystem read/write permissions to the application identity and protect backups, containers, and volumes that contain the database.
+
+For public deployments, use HTTPS, configure `AllowedHosts` appropriately rather than relying on `*`, apply request limits and timeouts, and decide whether API authentication or rate limiting is required. A local JSON file and SQLite are not authentication or authorization mechanisms. The database should not contain secrets merely because it is embedded.
+
+## Testing
+
+The test project includes provider-side contract tests using PactNet. These tests load a consumer-generated Pact file and replay its HTTP requests against a temporary provider application using the real `CountrySearchController`. 
+The contract defines the externally observable behavior shared between the consumer and provider, including the `GET /api/countries/search` route, query parameter, and response shape.
+
+Contract tests complement the existing tests rather than replacing them:
+
+- Unit tests verify the behavior of individual components, such as the search manager and service, in isolation.
+- Integration tests verify that components work together within the application. The service tests use a real in-memory SQLite database, so database mapping and persisted country-search behavior are tested without the production `app.db` file.
+- A contract test provides an additional, consumer-led check at the HTTP boundary and helps detect incompatible route, request, status, header, or response changes.
+
+Contract tests verify the provider against recorded consumer interactions; they do not replace unit tests for search logic or integration tests for database behavior. Together, these test levels help ensure that internal code changes do not break the public HTTP contract.
 
 ## Design Decisions
 PipeReader would be a good choice for processing very large JSON files with constant memory usage and handling buffer boundaries safely.
@@ -133,23 +189,3 @@ However, it is typically most beneficial when combined with incremental parsing 
 For this exercise, the additional complexity was not justified by the size of the dataset or the functional requirements.
 
 The current implementation favours clarity and maintainability while still providing acceptable performance.
-
-
-## Why I did not use SQLite
-
-SQLite was considered as an alternative approach, I will look at refactoring on the next iteration ?
-
-Benefits of SQLite would include:
-
-Fast indexed searches
-Efficient querying of large datasets
-Reduced memory usage
-Ability to leverage SQL and Full-Text Search (FTS)
-
-Introducing SQLite would require:
-
-Importing the JSON data into a database.
-Maintaining a database schema.
-Managing data synchronisation between the JSON source and the database.
-
-The implemented solution keeps the source data in its original JSON format and performs the required searches directly against it.
